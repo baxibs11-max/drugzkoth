@@ -1,0 +1,33 @@
+name: drugzkoth
+version: 1.0.0
+main: hu.drugz.koth.DrugzKoth
+api-version: '1.21'
+description: KOTH (king of the hill) plugin
+commands:
+  kothtop:
+    description: A legtobb KOTH-t megnyero jatekosok
+    usage: /kothtop
+  kothcreate:
+    description: KOTH letrehozasa a kijelolt teruleten
+    usage: /kothcreate <nev> <foglalasi ido masodpercben>
+    permission: drugzkoth.admin
+  kothwand:
+    description: KOTH terulet kijelolo palca
+    usage: /kothwand
+    permission: drugzkoth.admin
+  kothreward:
+    description: Jutalom hozzaadasa egy KOTH-hoz a kezedben levo itemmel, vagy a jutalmak listazasa
+    usage: /kothreward add <KOTH neve> <szazalek>
+    permission: drugzkoth.admin
+  kothrewarddelete:
+    description: Egy KOTH egyik jutalmanak torlese sorszam alapjan
+    usage: /kothrewarddelete <KOTH neve> <sorszam>
+    permission: drugzkoth.admin
+  kothdelete:
+    description: KOTH torlese a jutalmaival egyutt
+    usage: /kothdelete <KOTH neve>
+    permission: drugzkoth.admin
+permissions:
+  drugzkoth.admin:
+    description: KOTH admin parancsok
+    default: op
